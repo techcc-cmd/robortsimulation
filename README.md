@@ -120,4 +120,5 @@ npm run build      # TypeScript check + production Vite bundle
 npm run preview    # Preview built dist/ locally
 ```
 #   r o b o r t s i m u l a t i o n  
+ #   r o b o r t s i m u l a t i o n  
  
